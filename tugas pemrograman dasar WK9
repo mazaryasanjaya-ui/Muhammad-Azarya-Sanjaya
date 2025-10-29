@@ -1,0 +1,30 @@
+#include <iostream>
+#include <cmath>
+
+using namespace std;
+
+double distance(double x1, double y1, double x2, double y2) {
+    double dx = x2 - x1;
+    double dy = y2 - y1;
+    double dist = sqrt(pow(dx, 2) + pow(dy, 2));
+    return dist;
+    
+}
+
+int main () {
+    double x1, y1, x2, y2;
+    
+    cout << "masukkan koordinat titik 1 (x1 y1):";
+    cin >> x1 >> y1;
+    
+    cout << "masukkan koordinat titik 2 (x2 y2): ";
+    cin >> x2 >> y2;
+    
+    double dist = distance(x1, y1, x2, y2);
+    
+    cout << "jarak dari 2 titik tersebut adalah " << dist << " satuan" << endl;
+    
+    return 0;
+}
+
+    
